@@ -29,6 +29,10 @@ def send_message(message):
 		print("Error sending message", e)
 		return
 
+@app.route("/")
+def index():
+	return {"ati": "tree doctor is alive"}
+
 @app.route("/message/<msg>")
 def message(msg):
 	msg = unquote(msg)
